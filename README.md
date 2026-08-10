@@ -1,5 +1,7 @@
 # Subdivision Software is a software for displaying attractors of differential equations
 
+Target audience: Universities and High Schools with Extracurricular Activities in STEM
+
 Coding: Peter Taraba (main contributor), Claude AI (since May 2, 2026)
 
 Fixing Bugs: Claude AI (since May 2, 2026)
